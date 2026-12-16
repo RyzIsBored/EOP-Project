@@ -37,11 +37,11 @@ Project Requirements:
 ---------------------------------------------------------------------------------------------------------
 
 Roles / Module Ownership:
-- Registration and record management : 
+- Registration and record management : Hakim
 - Add records; validate identifier and text input; search and update records; display results
 - Transactions and calculations : Eizzul
 - Record transactions; calculate totals/charges/discounts; apply multiple conditional rules; show breakdown.
-- Monitoring and analysis : 
+- Monitoring and analysis : Danish
 - Use arrays for record analysis; compute totals, counts, averages and extrema; generate a 2D summary table.
 - Reporting and persistence : Ryzal
 - Create formatted reports; save and load text records; handle invalid file/input conditions; verify loaded data.
@@ -54,7 +54,7 @@ Main Tasks (In chronological order):
 
 - [X] Decide on topic
 - [X] Make Cover page
-- [ ] Delegate roles
+- [X] Delegate roles
 - [ ] Pseudocode+flowchart for each role's task
 - [ ] Design general workflow
 - [ ] Coding
