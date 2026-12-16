@@ -39,17 +39,21 @@ Project Requirements:
 Roles / Module Ownership:
 - Registration and record management : 
     Add records; validate identifier and text input; search and update records; display results
-- Transactions and calculations :
+- Transactions and calculations : Eizzul
     Record transactions; calculate totals/charges/discounts; apply multiple conditional rules; show breakdown.
 - Monitoring and analysis : 
     Use arrays for record analysis; compute totals, counts, averages and extrema; generate a 2D summary table.
-- Reporting and persistence :
+- Reporting and persistence : Ryzal
     Create formatted reports; save and load text records; handle invalid file/input conditions; verify loaded data.
+
+Each member must author identifiable methods (use @author) and independently explain the logic of their module. 
+Integration may be collaborative, but individual ownership must be evidenced by method names, test cases, a contribution log and code annotations.
+
 
 Main Tasks (In chronological order):
 
-- [ ] Decide on topic
-- [ ] Make Cover page
+- [/] Decide on topic
+- [/] Make Cover page
 - [ ] Delegate roles
 - [ ] Pseudocode+flowchart for each role's task
 - [ ] Design general workflow
