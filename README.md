@@ -52,8 +52,8 @@ Integration may be collaborative, but individual ownership must be evidenced by 
 
 Main Tasks (In chronological order):
 
-- [/] Decide on topic
-- [/] Make Cover page
+- [X] Decide on topic
+- [X] Make Cover page
 - [ ] Delegate roles
 - [ ] Pseudocode+flowchart for each role's task
 - [ ] Design general workflow
